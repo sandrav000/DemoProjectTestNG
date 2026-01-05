@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-02T12:12:10 IST" name="Suite" finished-at="2026-01-02T12:12:19 IST" duration-ms="8660">
+    <groups>
+    </groups>
+    <test started-at="2026-01-02T12:12:10 IST" name="Test" finished-at="2026-01-02T12:12:19 IST" duration-ms="8660">
+      <class name="testscript.LoginTest">
+        <test-method is-config="true" signature="browserInitialization(java.lang.String)[pri:0, instance:testscript.LoginTest@434a63ab]" started-at="2026-01-02T12:12:10 IST" name="browserInitialization" finished-at="2026-01-02T12:12:13 IST" duration-ms="2431" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserInitialization -->
+        <test-method signature="verifyTheUserIsAbleToLoginUsingInValidCredentials()[pri:0, instance:testscript.LoginTest@434a63ab]" started-at="2026-01-02T12:12:13 IST" name="verifyTheUserIsAbleToLoginUsingInValidCredentials" finished-at="2026-01-02T12:12:16 IST" duration-ms="2778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTheUserIsAbleToLoginUsingInValidCredentials -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@434a63ab]" started-at="2026-01-02T12:12:16 IST" name="browserQuit" finished-at="2026-01-02T12:12:16 IST" duration-ms="254" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyTheUserIsAbleToLoginUsingInValidCredentials status=SUCCESS method=LoginTest.verifyTheUserIsAbleToLoginUsingInValidCredentials()[pri:0, instance:testscript.LoginTest@434a63ab] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+        <test-method is-config="true" signature="browserInitialization(java.lang.String)[pri:0, instance:testscript.LoginTest@434a63ab]" started-at="2026-01-02T12:12:16 IST" name="browserInitialization" finished-at="2026-01-02T12:12:18 IST" duration-ms="1827" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserInitialization -->
+        <test-method signature="verifyTheUserIsAbleToLoginUsingInvalidUsernameAndValidPassword()[pri:0, instance:testscript.LoginTest@434a63ab]" started-at="2026-01-02T12:12:18 IST" name="verifyTheUserIsAbleToLoginUsingInvalidUsernameAndValidPassword" finished-at="2026-01-02T12:12:19 IST" duration-ms="1044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTheUserIsAbleToLoginUsingInvalidUsernameAndValidPassword -->
+        <test-method is-config="true" signature="browserQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@434a63ab]" started-at="2026-01-02T12:12:19 IST" name="browserQuit" finished-at="2026-01-02T12:12:19 IST" duration-ms="265" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyTheUserIsAbleToLoginUsingInvalidUsernameAndValidPassword status=SUCCESS method=LoginTest.verifyTheUserIsAbleToLoginUsingInvalidUsernameAndValidPassword()[pri:0, instance:testscript.LoginTest@434a63ab] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserQuit -->
+      </class> <!-- testscript.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
