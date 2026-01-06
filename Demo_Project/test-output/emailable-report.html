@@ -8,45 +8,12 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">MultiBrowserTesting</th></tr>
-<tr><td><a href="#t0">ChromeTest</a></td><td class="num">1</td><td class="num">0</td><td class="num attn">2</td><td class="num attn">1</td><td class="num">8,276</td><td></td><td></td></tr>
-<tr class="stripe"><td><a href="#t1">FirefoxTest</a></td><td class="num">1</td><td class="num">0</td><td class="num attn">2</td><td class="num attn">1</td><td class="num">24,888</td><td></td><td></td></tr>
-<tr><th>Total</th><th class="num">2</th><th class="num">0</th><th class="num attn">4</th><th class="num attn">2</th><th class="num">33,164</th><th colspan="2"></th></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">8,797</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">MultiBrowserTesting</th></tr></tbody><tbody id="t0"><tr><th colspan="4">ChromeTest &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">testscript.LoginTest</td><td><a href="#m0">verifyTheUserIsAbleToLoginUsingValidCredentials</a></td><td rowspan="1">1767636594520</td><td rowspan="1">64</td></tr><tr><th colspan="4">ChromeTest &#8212; retried</th></tr><tr class="retriedeven"><td rowspan="2">testscript.LoginTest</td><td><a href="#m1">verifyTheUserIsAbleToLoginUsingValidCredentials</a></td><td rowspan="2">1767636591488</td><td rowspan="2">99</td></tr><tr class="retriedeven"><td><a href="#m2">verifyTheUserIsAbleToLoginUsingValidCredentials</a></td></tr><tr><th colspan="4">ChromeTest &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">testscript.LoginTest</td><td><a href="#m3">verifyTheUserIsAbleToLoginUsingValidUsernameAndInvalidPassword</a></td><td rowspan="1">1767636588507</td><td rowspan="1">1488</td></tr></tbody>
-<tbody id="t1"><tr><th colspan="4">FirefoxTest &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">testscript.LoginTest</td><td><a href="#m4">verifyTheUserIsAbleToLoginUsingValidCredentials</a></td><td rowspan="1">1767636618197</td><td rowspan="1">98</td></tr><tr><th colspan="4">FirefoxTest &#8212; retried</th></tr><tr class="retriedeven"><td rowspan="2">testscript.LoginTest</td><td><a href="#m5">verifyTheUserIsAbleToLoginUsingValidCredentials</a></td><td rowspan="2">1767636611921</td><td rowspan="2">154</td></tr><tr class="retriedeven"><td><a href="#m6">verifyTheUserIsAbleToLoginUsingValidCredentials</a></td></tr><tr><th colspan="4">FirefoxTest &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">testscript.LoginTest</td><td><a href="#m7">verifyTheUserIsAbleToLoginUsingValidUsernameAndInvalidPassword</a></td><td rowspan="1">1767636598771</td><td rowspan="1">562</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">testscript.LoginTest</td><td><a href="#m0">verifyTheUserIsAbleToLoginUsingInValidCredentials</a></td><td rowspan="1">1767674586826</td><td rowspan="1">2746</td></tr><tr class="passedeven"><td><a href="#m1">verifyTheUserIsAbleToLoginUsingInvalidUsernameAndValidPassword</a></td><td rowspan="1">1767674591277</td><td rowspan="1">715</td></tr></tbody>
 </table>
-<h2>ChromeTest</h2><h3 id="m0">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingValidCredentials</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;org.apache.poi.xssf.usermodel.XSSFCell.getStringCellValue()&quot; because &quot;c&quot; is null
-	at utilities.ExcelUtility.readStringData(ExcelUtility.java:26)
-	at testscript.LoginTest.verifyTheUserIsAbleToLoginUsingValidCredentials(LoginTest.java:17)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingValidCredentials</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;org.apache.poi.xssf.usermodel.XSSFCell.getStringCellValue()&quot; because &quot;c&quot; is null
-	at utilities.ExcelUtility.readStringData(ExcelUtility.java:26)
-	at testscript.LoginTest.verifyTheUserIsAbleToLoginUsingValidCredentials(LoginTest.java:17)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingValidCredentials</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;org.apache.poi.xssf.usermodel.XSSFCell.getStringCellValue()&quot; because &quot;c&quot; is null
-	at utilities.ExcelUtility.readStringData(ExcelUtility.java:26)
-	at testscript.LoginTest.verifyTheUserIsAbleToLoginUsingValidCredentials(LoginTest.java:17)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingValidUsernameAndInvalidPassword</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h2>FirefoxTest</h2><h3 id="m4">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingValidCredentials</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;org.apache.poi.xssf.usermodel.XSSFCell.getStringCellValue()&quot; because &quot;c&quot; is null
-	at utilities.ExcelUtility.readStringData(ExcelUtility.java:26)
-	at testscript.LoginTest.verifyTheUserIsAbleToLoginUsingValidCredentials(LoginTest.java:17)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m5">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingValidCredentials</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;org.apache.poi.xssf.usermodel.XSSFCell.getStringCellValue()&quot; because &quot;c&quot; is null
-	at utilities.ExcelUtility.readStringData(ExcelUtility.java:26)
-	at testscript.LoginTest.verifyTheUserIsAbleToLoginUsingValidCredentials(LoginTest.java:17)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m6">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingValidCredentials</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;org.apache.poi.xssf.usermodel.XSSFCell.getStringCellValue()&quot; because &quot;c&quot; is null
-	at utilities.ExcelUtility.readStringData(ExcelUtility.java:26)
-	at testscript.LoginTest.verifyTheUserIsAbleToLoginUsingValidCredentials(LoginTest.java:17)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m7">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingValidUsernameAndInvalidPassword</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test</h2><h3 id="m0">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingInValidCredentials</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">testscript.LoginTest#verifyTheUserIsAbleToLoginUsingInvalidUsernameAndValidPassword</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>
